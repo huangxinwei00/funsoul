@@ -1,0 +1,38 @@
+{
+  "name": "fun-soul",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "有趣的灵魂：会说话·会听话·会思考·有主见",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "check": "node scripts/check-content.mjs",
+    "test": "vitest run",
+    "cap:sync": "npm run build && npx cap sync android",
+    "android:debug": "npm run cap:sync && cd android && gradlew.bat assembleDebug"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
+    "@types/markdown-it-container": "^4.0.1",
+    "@vite-pwa/vitepress": "^2.0.6",
+    "@vscode/markdown-it-katex": "^1.1.2",
+    "gray-matter": "^4.0.3",
+    "katex": "^0.19.1",
+    "magicast": "^0.5.5",
+    "markdown-it-container": "^4.0.0",
+    "mermaid": "^13.0.0",
+    "typescript": "^7.1.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitepress": "^1.6.4",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^9.2.0"
+  }
+}

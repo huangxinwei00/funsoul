@@ -1,0 +1,187 @@
+/* ============ 组件公共样式 ============ */
+
+.fs-card {
+  background: var(--vp-c-bg-elv);
+  border: var(--fs-border);
+  border-radius: var(--fs-radius);
+  box-shadow: var(--fs-shadow);
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.fs-card h3,
+.fs-card h4 {
+  margin-top: 0 !important;
+  border: none;
+  padding-top: 0;
+}
+
+.fs-tag {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 20px;
+  padding: 0 8px;
+  margin: 0 6px 4px 0;
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  white-space: nowrap;
+}
+.fs-tag.gray {
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+}
+
+.fs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: calc(var(--fs-radius) * 0.8);
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.fs-btn:hover {
+  border-color: var(--vp-c-brand-2);
+  color: var(--vp-c-brand-1);
+}
+.fs-btn:focus-visible,
+.fs-opt:focus-visible {
+  outline: 2px solid var(--vp-c-brand-2);
+  outline-offset: 2px;
+}
+.fs-btn.primary {
+  background: var(--vp-c-brand-2);
+  border-color: var(--vp-c-brand-2);
+  color: #fff;
+}
+.fs-btn.primary:hover {
+  background: var(--vp-c-brand-1);
+  color: #fff;
+}
+.fs-btn.active {
+  background: var(--vp-c-brand-soft);
+  border-color: var(--vp-c-brand-2);
+  color: var(--vp-c-brand-1);
+}
+.fs-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+html[data-skin='cartoon'] .fs-btn {
+  border: 2px solid #2b2b2b;
+  box-shadow: 2px 2px 0 #2b2b2b;
+}
+html.dark[data-skin='cartoon'] .fs-btn {
+  border-color: #eee;
+  box-shadow: 2px 2px 0 #000;
+}
+
+.fs-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.fs-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  min-height: 44px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: calc(var(--fs-radius) * 0.8);
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 15px;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.fs-opt:hover:not(:disabled) {
+  border-color: var(--vp-c-brand-2);
+}
+.fs-opt.ok {
+  border-color: var(--fs-ok);
+  background: var(--fs-ok-soft);
+}
+.fs-opt.bad {
+  border-color: var(--fs-bad);
+  background: var(--fs-bad-soft);
+}
+.fs-opt:disabled {
+  cursor: default;
+}
+
+.fs-explain {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: calc(var(--fs-radius) * 0.8);
+  background: var(--vp-c-bg-soft);
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+.fs-explain.ok {
+  border-left: 4px solid var(--fs-ok);
+}
+.fs-explain.bad {
+  border-left: 4px solid var(--fs-bad);
+}
+
+.fs-muted {
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+}
+
+.fs-textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: 10px 12px;
+  border-radius: calc(var(--fs-radius) * 0.8);
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.7;
+  resize: vertical;
+}
+.fs-textarea:focus {
+  outline: none;
+  border-color: var(--vp-c-brand-2);
+}
+
+.fs-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.fs-progress {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--vp-c-default-soft);
+  overflow: hidden;
+}
+.fs-progress > i {
+  display: block;
+  height: 100%;
+  background: var(--vp-c-brand-2);
+  border-radius: 99px;
+  transition: width 0.3s;
+}
+
+/* KaTeX 显示公式横向滚动，避免手机溢出 */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}

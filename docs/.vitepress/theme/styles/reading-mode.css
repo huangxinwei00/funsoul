@@ -1,0 +1,43 @@
+/* ============ 三档阅读模式 ============
+ * 速读 quick：只显示标题、速读要点卡、练习区
+ * 标准 std  ：显示正文，隐藏速读卡与深度延伸
+ * 深度 deep ：正文 + 深度延伸
+ */
+
+.fs-block {
+  margin: 20px 0;
+  padding: 16px 20px;
+  border-radius: var(--fs-radius);
+  border: var(--fs-border);
+  background: var(--vp-c-bg-soft);
+}
+.fs-block-title {
+  margin: 0 0 8px !important;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+}
+.fs-quick {
+  background: var(--vp-c-brand-soft);
+  border-left: 4px solid var(--vp-c-brand-2);
+}
+.fs-deep {
+  border-left: 4px solid var(--vp-c-text-3);
+}
+.fs-keep {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+html[data-read='quick'] .vp-doc > div:has(> .fs-quick) > :not(.fs-quick):not(.fs-keep):not(h1) {
+  display: none !important;
+}
+html:not([data-read='quick']) .fs-quick {
+  display: none;
+}
+html:not([data-read='deep']) .fs-deep {
+  display: none;
+}
+html[data-read='quick'] .VPDocAsideOutline {
+  display: none;
+}

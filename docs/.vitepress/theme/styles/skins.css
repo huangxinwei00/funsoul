@@ -1,0 +1,139 @@
+/* ============ 三套皮肤 + 暗色 + 字号 ============ */
+
+:root {
+  --fs-radius: 10px;
+  --fs-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --fs-border: 1px solid var(--vp-c-divider);
+  --fs-ok: #2e9d5b;
+  --fs-bad: #d9534f;
+  --fs-ok-soft: rgba(46, 157, 91, 0.12);
+  --fs-bad-soft: rgba(217, 83, 79, 0.12);
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+}
+
+/* ---------- 温暖文艺（默认） ---------- */
+html[data-skin='warm'] {
+  --vp-c-brand-1: #c85a24;
+  --vp-c-brand-2: #e0743b;
+  --vp-c-brand-3: #e8743b;
+  --vp-c-brand-soft: rgba(232, 116, 59, 0.14);
+  --vp-c-bg: #fbf7f0;
+  --vp-c-bg-alt: #f4ede1;
+  --vp-c-bg-soft: #f1e8da;
+  --vp-c-bg-elv: #fffdf9;
+  --vp-c-divider: #e6dccb;
+  --vp-c-gutter: #ece3d4;
+  --vp-c-text-1: #2f2a24;
+  --vp-c-text-2: #5c5348;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #c85a24 20%, #e8a33b);
+  --vp-font-family-base: 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC',
+    'SimSun', -apple-system, 'PingFang SC', 'Microsoft YaHei', serif;
+  --fs-radius: 12px;
+  --fs-shadow: 0 2px 14px rgba(120, 80, 30, 0.08);
+}
+html.dark[data-skin='warm'] {
+  --vp-c-brand-1: #f0935c;
+  --vp-c-brand-2: #e8743b;
+  --vp-c-brand-3: #c85a24;
+  --vp-c-brand-soft: rgba(240, 147, 92, 0.16);
+  --vp-c-bg: #1d1a17;
+  --vp-c-bg-alt: #171512;
+  --vp-c-bg-soft: #27231f;
+  --vp-c-bg-elv: #242019;
+  --vp-c-divider: #3a332b;
+  --vp-c-gutter: #120f0d;
+  --vp-c-text-1: #efe6da;
+  --vp-c-text-2: #c4b8a8;
+  --fs-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- 清爽科技 ---------- */
+html[data-skin='tech'] {
+  --vp-c-brand-1: #1f5fd6;
+  --vp-c-brand-2: #2f6feb;
+  --vp-c-brand-3: #4f8cff;
+  --vp-c-brand-soft: rgba(47, 111, 235, 0.12);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #2f6feb 20%, #14b8a6);
+  --fs-radius: 6px;
+  --fs-shadow: 0 1px 6px rgba(15, 30, 60, 0.08);
+}
+html.dark[data-skin='tech'] {
+  --vp-c-brand-1: #6ea2ff;
+  --vp-c-brand-2: #4f8cff;
+  --vp-c-brand-3: #2f6feb;
+  --vp-c-brand-soft: rgba(110, 162, 255, 0.16);
+  --fs-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- 活泼卡通 ---------- */
+html[data-skin='cartoon'] {
+  --vp-c-brand-1: #e23d6d;
+  --vp-c-brand-2: #ff5c8a;
+  --vp-c-brand-3: #ff7aa2;
+  --vp-c-brand-soft: rgba(255, 92, 138, 0.14);
+  --vp-c-bg: #fffaf2;
+  --vp-c-bg-alt: #fff1dc;
+  --vp-c-bg-soft: #ffeccf;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-divider: #2b2b2b33;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #ff5c8a 10%, #ffb020 50%, #3cc8a0);
+  --vp-font-family-base: 'Yuanti SC', 'YouYuan', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --fs-radius: 18px;
+  --fs-shadow: 4px 4px 0 #2b2b2b;
+  --fs-border: 2px solid #2b2b2b;
+}
+html.dark[data-skin='cartoon'] {
+  --vp-c-brand-1: #ff86a8;
+  --vp-c-brand-2: #ff5c8a;
+  --vp-c-brand-3: #e23d6d;
+  --vp-c-bg: #1c1a22;
+  --vp-c-bg-alt: #16141b;
+  --vp-c-bg-soft: #26232e;
+  --vp-c-bg-elv: #221f29;
+  --vp-c-divider: #ffffff33;
+  --fs-shadow: 4px 4px 0 #000;
+  --fs-border: 2px solid #f1f1f1aa;
+}
+
+/* ---------- 字号（照顾中老年读者） ---------- */
+html[data-font='l'] {
+  font-size: 18px;
+}
+html[data-font='xl'] {
+  font-size: 20px;
+}
+html[data-font='l'] .vp-doc p,
+html[data-font='l'] .vp-doc li {
+  font-size: 17.5px;
+  line-height: 1.9;
+}
+html[data-font='xl'] .vp-doc p,
+html[data-font='xl'] .vp-doc li {
+  font-size: 19.5px;
+  line-height: 1.95;
+}
+html[data-font='l'] .VPSidebarItem .text {
+  font-size: 15px;
+}
+html[data-font='xl'] .VPSidebarItem .text {
+  font-size: 16.5px;
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+}
+
+/* 卡通皮肤下的 VitePress 自带元素 */
+html[data-skin='cartoon'] .VPButton.brand,
+html[data-skin='cartoon'] .VPFeature {
+  border: var(--fs-border) !important;
+  box-shadow: var(--fs-shadow);
+}
+html[data-skin='cartoon'] .VPFeature {
+  border-radius: var(--fs-radius);
+}
